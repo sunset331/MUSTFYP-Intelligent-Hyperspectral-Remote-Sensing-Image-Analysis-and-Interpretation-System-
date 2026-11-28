@@ -1,0 +1,30 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# CUDA 编译产物（kernels/ 84MB，克隆后需自行编译）
+kernels/
+*.pyd
+*.cu.o
+*.so
+
+# LaTeX 编译中间文件
+*.aux
+*.log
+*.out
+*.lof
+*.lot
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# 结果里的临时/大文件
+results/*.png
+*.tmp
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
