@@ -28,3 +28,6 @@ results/*.png
 # 系统/编辑器
 .DS_Store
 Thumbs.db
+
+# 本机配置交接文档（含私有配置路径，不进仓库）
+CONFIG_HANDOFF.md
